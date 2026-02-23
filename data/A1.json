@@ -7,7 +7,7 @@
 "tabData": [
  {
 "tagType":"html",
-"tagHTML":"<div class='prayer-card'><h3>Namaskär Mahämangal Sutra</h3><p class='prayer-text'><i>The fundamental and most important prayer in Jainism, offering obeisance to the five supreme beings (Panch Parameshthi).</i></p><hr><h4>Original Prayer & Pronunciation</h4><p class='prayer-text'><b>Namo Arihantänam</b><br><b>Namo Siddhänam</b><br><b>Namo Äyariyänam</b><br><b>Namo Uvajjhäyänam</b><br><b>Namo Loe Savva Sähunam</b></p><p class='prayer-text'><b>Eso Pancha Namukkäro</b><br><b>Savva Pävappanäsano</b><br><b>Mangalänam cha Savvesim</b><br><b>Padhamam Havai Mangalam</b></p><hr><h4>Meaning</h4><p class='prayer-text'>I bow to all Arihants (enlightened beings with a physical body).<br>I bow to all Siddhas (liberated souls).<br>I bow to all the Ächäryas (heads of the ascetic order).<br>I bow to all the Upädhyäys (ascetic teachers).<br>I bow to all the Sädhus and Sädhvis (monks and nuns) in the universe.</p><p class='prayer-text'>To these five types of great souls, I offer my prayers. May such prayer help diminish all my negative vibrations and sins. Amongst all auspicious benedictions, this prayer is the foremost.</p></div>"
+"tagHTML":"<div class='prayer-card'><h3>Namaskär Mahämangal Sutra</h3><p class='prayer-text'><i>The most sacred and universal prayer in Jainism, offering obeisance to the five supreme beings (Panch Parameshthi).</i></p><hr><h4>Original Prayer & Pronunciation</h4><p class='prayer-text'><b>Namo Arihantänam</b><br><b>Namo Siddhänam</b><br><b>Namo Äyariyänam</b><br><b>Namo Uvajjhäyänam</b><br><b>Namo Loe Savva Sähunam</b></p><p class='prayer-text'><b>Eso Pancha Namukkäro</b><br><b>Savva Pävappanäsano</b><br><b>Mangalänam cha Savvesim</b><br><b>Padhamam Havai Mangalam</b></p><hr><h4>Meaning</h4><p class='prayer-text'>I bow to all Arihants (enlightened beings with a physical body).<br>I bow to all Siddhas (liberated souls).<br>I bow to all the Ächäryas (heads of the ascetic order).<br>I bow to all the Upädhyäys (ascetic teachers).<br>I bow to all the Sädhus and Sädhvis (monks and nuns) in the universe.</p><p class='prayer-text'>To these five types of great souls, I offer my prayers.May this prayer destroy all my sins and remove obstacles.  Amongst all auspicious benedictions, this prayer is the foremost.</p></div>"
  }
  ]
  },
@@ -118,7 +118,7 @@
 "answer":"Shivmastu Sarva Jagatah"
  },
  {
-"question":"Which prayer is an offering of gratitude to the Guru for removing the'darkness of ignorance'?",
+"question":"Which prayer is an offering of gratitude to the Guru for removing the 'darkness of ignorance'?",
 "options": [
 "Sadguru Prayers",
 "Ajnäna Timirändhänam",
@@ -128,7 +128,7 @@
 "answer":"Ajnäna Timirändhänam"
  },
  {
-"question":"The prayer beginning'Ädimam pruthivinatha...' gives respect to which Tirthankar?",
+"question":"The prayer beginning 'Ädimam pruthivinatha...' gives respect to which Tirthankar?",
 "options": [
 "Mahävir Swämi",
 "Pärshvanāth",
